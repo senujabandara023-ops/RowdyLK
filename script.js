@@ -1,5 +1,5 @@
 /* ============================================================
-   Alex Morgan — Developer Portfolio
+   Itz ROWDY — Developer Portfolio
    Vanilla JS interactions: nav, particles, typing, counters,
    scroll reveal, filtering, form validation, back-to-top
    ============================================================ */
