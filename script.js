@@ -325,11 +325,11 @@ document.querySelectorAll('a[href="#"]').forEach(a => {
 const cvBtn = document.getElementById('download-cv');
 cvBtn.addEventListener('click', () => {
   const cvContent = [
-    'ALEX MORGAN — Creative Web Developer & Software Engineer',
+    ' Itz ROWDY — Creative Web Developer & Software Engineer',
     '='.repeat(60),
     '',
-    'Email: alex.morgan@dev.com | Phone: +1 (555) 123-4567',
-    'Location: San Francisco, California',
+    'Email: senujabandara023@gmail.com | Phone: +94 711402139
+    'Location: Sri lanka,Kandy
     '',
     'EXPERIENCE',
     '- Senior Full-Stack Developer, TechNova Solutions (2023–Present)',
