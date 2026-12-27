@@ -347,7 +347,7 @@ cvBtn.addEventListener('click', () => {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = 'Alex_Morgan_CV.txt';
+  link.download = ' Itz ROWDY';
   document.body.appendChild(link);
   link.click();
   link.remove();
