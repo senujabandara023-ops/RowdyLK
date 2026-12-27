@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan — Creative Web Developer & Software Engineer. Building premium, performant web experiences." />
+  <title>Alex Morgan | Creative Web Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== BACKGROUND FX ===================== -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#home" class="logo">
+        <span class="logo-bracket">&lt;</span>Alex<span class="logo-accent">.</span>Morgan<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary btn-nav">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero section" id="home">
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <p class="hero-intro"><span class="wave">👋</span> Hello, I'm</p>
+        <h1 class="hero-name">Alex <span class="gradient-text">Morgan</span></h1>
+        <h2 class="hero-title">
+          <span id="typing-text"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-desc">
+          A passionate software engineer who transforms complex problems into elegant,
+          high-performance web experiences. I build digital products that users love
+          and businesses rely on.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-code"></i> View My Projects
+          </a>
+          <a href="#" class="btn btn-outline" id="download-cv">
+            <i class="fa-solid fa-download"></i> Download CV
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-2">
+        <div class="hero-illustration">
+          <!-- 3D-style code illustration -->
+          <svg viewBox="0 0 400 420" class="dev-svg" role="img" aria-label="Developer illustration">
+            <defs>
+              <linearGradient id="codeGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#a855f7"/>
+              </linearGradient>
+              <linearGradient id="screenGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <!-- Floating code card -->
+            <g class="float-slow">
+              <rect x="40" y="60" width="320" height="240" rx="16" fill="url(#screenGrad)" stroke="url(#codeGrad)" stroke-width="2"/>
+              <circle cx="66" cy="86" r="5" fill="#f87171"/><circle cx="86" cy="86" r="5" fill="#fbbf24"/><circle cx="106" cy="86" r="5" fill="#34d399"/>
+              <text x="66" y="130" fill="url(#codeGrad)" font-family="monospace" font-size="16" font-weight="bold">&lt;/&gt;</text>
+              <rect x="66" y="150" width="180" height="10" rx="5" fill="url(#codeGrad)" opacity="0.9"/>
+              <rect x="66" y="172" width="240" height="10" rx="5" fill="#64748b" opacity="0.6"/>
+              <rect x="66" y="194" width="150" height="10" rx="5" fill="#22d3ee" opacity="0.7"/>
+              <rect x="86" y="216" width="200" height="10" rx="5" fill="#64748b" opacity="0.45"/>
+              <rect x="86" y="238" width="130" height="10" rx="5" fill="#a855f7" opacity="0.7"/>
+              <rect x="66" y="260" width="120" height="10" rx="5" fill="url(#codeGrad)" opacity="0.8"/>
+            </g>
+            <!-- Floating badges -->
+            <g class="float-med">
+              <circle cx="345" cy="330" r="34" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+              <text x="345" y="338" text-anchor="middle" fill="#22d3ee" font-family="monospace" font-size="20" font-weight="bold">JS</text>
+            </g>
+            <g class="float-fast">
+              <circle cx="60" cy="330" r="34" fill="#0f172a" stroke="#a855f7" stroke-width="2"/>
+              <text x="60" y="338" text-anchor="middle" fill="#a855f7" font-family="monospace" font-size="18" font-weight="bold">&lt;/&gt;</text>
+            </g>
+            <!-- Avatar circle -->
+            <g class="float-med">
+              <circle cx="200" cy="355" r="42" fill="#1e1b4b" stroke="url(#codeGrad)" stroke-width="3"/>
+              <text x="200" y="368" text-anchor="middle" fill="#fff" font-family="Space Grotesk" font-size="26" font-weight="700">AM</text>
+            </g>
+          </svg>
+          <div class="hero-ring ring-1"></div>
+          <div class="hero-ring ring-2"></div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to about"><i class="fa-solid fa-chevron-down"></i></a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">&lt;about /&gt;</p>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-frame">
+            <div class="about-img">
+              <span class="about-initials">AM</span>
+              <div class="about-img-badge"><i class="fa-solid fa-circle-check"></i> Open to work</div>
+            </div>
+            <div class="about-frame-border"></div>
+          </div>
+        </div>
+        <div class="about-content reveal delay-1">
+          <h3 class="about-heading">Building digital products with <span class="gradient-text">passion & precision</span></h3>
+          <p>
+            I'm a full-stack developer with 5+ years of experience crafting web applications
+            for startups and enterprise clients. My approach blends clean architecture,
+            pixel-perfect design, and a deep obsession with performance.
+          </p>
+          <p>
+            From brainstorming ideas to deploying production systems, I own the full
+            development lifecycle — always with a focus on user experience, accessibility,
+            and maintainable code.
+          </p>
+          <div class="stats-grid">
+            <div class="stat-card"><span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span><p>Years of Experience</p></div>
+            <div class="stat-card"><span class="stat-num" data-target="120">0</span><span class="stat-plus">+</span><p>Projects Completed</p></div>
+            <div class="stat-card"><span class="stat-num" data-target="80">0</span><span class="stat-plus">+</span><p>Happy Clients</p></div>
+          </div>
+          <a href="#" class="btn btn-primary"><i class="fa-solid fa-file-arrow-down"></i> Download CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">&lt;skills /&gt;</p>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <p class="section-sub">Technologies I use to bring ideas to life</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal"><i class="fa-brands fa-html5 skill-icon html"></i><h3>HTML5</h3><div class="progress"><div class="progress-bar" data-width="95"><span>95%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-brands fa-css3-alt skill-icon css"></i><h3>CSS3</h3><div class="progress"><div class="progress-bar" data-width="92"><span>92%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-brands fa-js skill-icon js"></i><h3>JavaScript</h3><div class="progress"><div class="progress-bar" data-width="90"><span>90%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-brands fa-react skill-icon react"></i><h3>React.js</h3><div class="progress"><div class="progress-bar" data-width="85"><span>85%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-brands fa-node-js skill-icon node"></i><h3>Node.js</h3><div class="progress"><div class="progress-bar" data-width="82"><span>82%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-brands fa-php skill-icon php"></i><h3>PHP</h3><div class="progress"><div class="progress-bar" data-width="78"><span>78%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-brands fa-python skill-icon python"></i><h3>Python</h3><div class="progress"><div class="progress-bar" data-width="75"><span>75%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-solid fa-database skill-icon sql"></i><h3>MySQL</h3><div class="progress"><div class="progress-bar" data-width="80"><span>80%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-brands fa-git-alt skill-icon git"></i><h3>Git &amp; GitHub</h3><div class="progress"><div class="progress-bar" data-width="88"><span>88%</span></div></div></div>
+        <div class="skill-card reveal"><i class="fa-solid fa-mobile-screen skill-icon rwd"></i><h3>Responsive Design</h3><div class="progress"><div class="progress-bar" data-width="94"><span>94%</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">&lt;services /&gt;</p>
+        <h2 class="section-title">What I <span class="gradient-text">Offer</span></h2>
+        <p class="section-sub">End-to-end solutions tailored to your needs</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+          <h3>Web Development</h3>
+          <p>Complete web applications built with modern stacks, from concept to deployment with scalable architecture.</p>
+          <span class="service-number">01</span>
+        </div>
+        <div class="service-card reveal delay-1">
+          <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+          <h3>Frontend Development</h3>
+          <p>Pixel-perfect, interactive UIs with React, vanilla JS, and cutting-edge CSS animations.</p>
+          <span class="service-number">02</span>
+        </div>
+        <div class="service-card reveal delay-2">
+          <div class="service-icon"><i class="fa-solid fa-server"></i></div>
+          <h3>Backend Development</h3>
+          <p>Robust APIs, authentication systems, and database design with Node.js, PHP, and Python.</p>
+          <span class="service-number">03</span>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Intuitive, beautiful interfaces designed around user research and modern design systems.</p>
+          <span class="service-number">04</span>
+        </div>
+        <div class="service-card reveal delay-1">
+          <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Responsive Design</h3>
+          <p>Flawless experiences on every device — mobile-first layouts that adapt beautifully.</p>
+          <span class="service-number">05</span>
+        </div>
+        <div class="service-card reveal delay-2">
+          <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <h3>Website Maintenance</h3>
+          <p>Ongoing updates, performance optimization, security patches, and technical support.</p>
+          <span class="service-number">06</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">&lt;projects /&gt;</p>
+        <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+        <p class="section-sub">A selection of projects I'm proud of</p>
+      </div>
+
+      <div class="filter-btns reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project cards populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE & EDUCATION ===================== -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">&lt;journey /&gt;</p>
+        <h2 class="section-title">Experience &amp; <span class="gradient-text">Education</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2023 — Present</span>
+          <h3>Senior Full-Stack Developer</h3>
+          <h4>TechNova Solutions</h4>
+          <p>Leading a team of 6 developers building a SaaS analytics platform serving 50k+ users. Reduced load times by 60% through performance engineering.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2021 — 2023</span>
+          <h3>Frontend Developer</h3>
+          <h4>PixelCraft Studio</h4>
+          <p>Built award-winning marketing sites and e-commerce experiences for clients across fintech, health, and education sectors.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2020 — 2021</span>
+          <h3>Software Engineer Intern</h3>
+          <h4>CloudBase Inc.</h4>
+          <p>Developed internal tooling with Node.js and PostgreSQL. Earned "Outstanding Intern" recognition for shipping 12 features in 6 months.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2016 — 2020</span>
+          <h3>B.Sc. Computer Science</h3>
+          <h4>State University</h4>
+          <p>Graduated with honors. Focused on software engineering, databases, and human-computer interaction. President of the Coding Club.</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">2022</span>
+          <h3>AWS Certified Developer</h3>
+          <h4>Amazon Web Services</h4>
+          <p>Professional certification in designing, deploying, and debugging cloud-based applications using AWS services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">&lt;contact /&gt;</p>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-sub">Have a project in mind? Let's build something great together.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div><h4>Email</h4><p>alex.morgan@dev.com</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div><h4>Phone</h4><p>+1 (555) 123-4567</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><h4>Location</h4><p>San Francisco, California</p></div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal delay-1" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder=" " required />
+              <label for="name">Your Name</label>
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder=" " required />
+              <label for="email">Your Email</label>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" placeholder=" " required />
+            <label for="subject">Subject</label>
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Your Message</label>
+            <span class="error-msg"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+            <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> Send Message</span>
+            <span class="btn-loading" hidden><i class="fa-solid fa-spinner fa-spin"></i> Sending...</span>
+          </button>
+          <div class="form-status" id="form-status" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="logo-bracket">&lt;</span>Alex<span class="logo-accent">.</span>Morgan<span class="logo-bracket">/&gt;</span></a>
+        <p>Crafting premium digital experiences with code and creativity.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <h4>Follow Me</h4>
+        <div class="footer-social-icons">
+          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Alex Morgan. All rights reserved. Built with <i class="fa-solid fa-heart"></i> and lots of coffee.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
