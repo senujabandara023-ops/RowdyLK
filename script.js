@@ -328,8 +328,8 @@ cvBtn.addEventListener('click', () => {
     ' Itz ROWDY — Creative Web Developer & Software Engineer',
     '='.repeat(60),
     '',
-    'Email: senujabandara023@gmail.com | Phone: +94 711402139
-    'Location: Sri lanka,Kandy
+    'Email: senujabandara023@gmail.com | Phone: +94 711402139',
+    'Location: Sri Lanka, Kandy',
     '',
     'EXPERIENCE',
     '- Senior Full-Stack Developer, TechNova Solutions (2023–Present)',
